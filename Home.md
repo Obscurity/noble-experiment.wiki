@@ -1,0 +1,1 @@
+This is a scratch pad/working document for lore and mechanics brainstorming relating to this project.
